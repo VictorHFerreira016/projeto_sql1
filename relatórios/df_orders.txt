@@ -1,0 +1,31 @@
+Quantidade de linhas: 99441
+Quantidade de colunas: 8
+
+Colunas e tipos:
+ - order_id: object
+ - customer_id: object
+ - order_status: object
+ - order_purchase_timestamp: object
+ - order_approved_at: object
+ - order_delivered_carrier_date: object
+ - order_delivered_customer_date: object
+ - order_estimated_delivery_date: object
+
+Exemplo da primeira linha:
+ - order_id: e481f51cbdc54678b7cc49136f2d6af7
+ - customer_id: 9ef432eb6251297304e76186b10a928d
+ - order_status: delivered
+ - order_purchase_timestamp: 2017-10-02 10:56:33
+ - order_approved_at: 2017-10-02 11:07:15
+ - order_delivered_carrier_date: 2017-10-04 19:55:00
+ - order_delivered_customer_date: 2017-10-10 21:25:13
+ - order_estimated_delivery_date: 2017-10-18 00:00:00
+
+Estatísticas descritivas:
+                                order_id                       customer_id order_status order_purchase_timestamp    order_approved_at order_delivered_carrier_date order_delivered_customer_date order_estimated_delivery_date
+count                              99441                             99441        99441                    99441                99281                        97658                         96476                         99441
+unique                             99441                             99441            8                    98875                90733                        81018                         95664                           459
+top     e481f51cbdc54678b7cc49136f2d6af7  9ef432eb6251297304e76186b10a928d    delivered      2018-08-02 12:05:26  2018-02-27 04:31:10          2018-05-09 15:48:00           2018-05-08 19:36:48           2017-12-20 00:00:00
+freq                                   1                                 1        96478                        3                    9                           47                             3                           522
+
+Medianas:

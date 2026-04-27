@@ -1,0 +1,37 @@
+Quantidade de linhas: 99224
+Quantidade de colunas: 7
+
+Colunas e tipos:
+ - review_id: object
+ - order_id: object
+ - review_score: int64
+ - review_comment_title: object
+ - review_comment_message: object
+ - review_creation_date: object
+ - review_answer_timestamp: object
+
+Exemplo da primeira linha:
+ - review_id: 7bc2406110b926393aa56f80a40eba40
+ - order_id: 73fc7af87114b39712e6da79b0a377eb
+ - review_score: 4
+ - review_comment_title: nan
+ - review_comment_message: nan
+ - review_creation_date: 2018-01-18 00:00:00
+ - review_answer_timestamp: 2018-01-18 21:46:59
+
+Estatísticas descritivas:
+                               review_id                          order_id  review_score review_comment_title review_comment_message review_creation_date review_answer_timestamp
+count                              99224                             99224  99224.000000                11568                  40977                99224                   99224
+unique                             98410                             98673           NaN                 4527                  36159                  636                   98248
+top     08528f70f579f0c830189efc523d2182  df56136b8031ecd28e200bb18e6ddb2e           NaN            Recomendo              Muito bom  2017-12-19 00:00:00     2017-06-15 23:21:05
+freq                                   3                                 3           NaN                  423                    230                  463                       4
+mean                                 NaN                               NaN      4.086421                  NaN                    NaN                  NaN                     NaN
+std                                  NaN                               NaN      1.347579                  NaN                    NaN                  NaN                     NaN
+min                                  NaN                               NaN      1.000000                  NaN                    NaN                  NaN                     NaN
+25%                                  NaN                               NaN      4.000000                  NaN                    NaN                  NaN                     NaN
+50%                                  NaN                               NaN      5.000000                  NaN                    NaN                  NaN                     NaN
+75%                                  NaN                               NaN      5.000000                  NaN                    NaN                  NaN                     NaN
+max                                  NaN                               NaN      5.000000                  NaN                    NaN                  NaN                     NaN
+
+Medianas:
+ - review_score: 5.0

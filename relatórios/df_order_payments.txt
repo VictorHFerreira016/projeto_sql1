@@ -1,0 +1,35 @@
+Quantidade de linhas: 103886
+Quantidade de colunas: 5
+
+Colunas e tipos:
+ - order_id: object
+ - payment_sequential: int64
+ - payment_type: object
+ - payment_installments: int64
+ - payment_value: float64
+
+Exemplo da primeira linha:
+ - order_id: b81ef226f3fe1789b1e8b2acac839d17
+ - payment_sequential: 1
+ - payment_type: credit_card
+ - payment_installments: 8
+ - payment_value: 99.33
+
+Estatísticas descritivas:
+                                order_id  payment_sequential payment_type  payment_installments  payment_value
+count                             103886       103886.000000       103886         103886.000000  103886.000000
+unique                             99440                 NaN            5                   NaN            NaN
+top     fa65dad1b0e818e3ccc5cb0e39231352                 NaN  credit_card                   NaN            NaN
+freq                                  29                 NaN        76795                   NaN            NaN
+mean                                 NaN            1.092679          NaN              2.853349     154.100380
+std                                  NaN            0.706584          NaN              2.687051     217.494064
+min                                  NaN            1.000000          NaN              0.000000       0.000000
+25%                                  NaN            1.000000          NaN              1.000000      56.790000
+50%                                  NaN            1.000000          NaN              1.000000     100.000000
+75%                                  NaN            1.000000          NaN              4.000000     171.837500
+max                                  NaN           29.000000          NaN             24.000000   13664.080000
+
+Medianas:
+ - payment_sequential: 1.0
+ - payment_installments: 1.0
+ - payment_value: 100.0

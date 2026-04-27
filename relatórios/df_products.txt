@@ -1,0 +1,47 @@
+Quantidade de linhas: 32951
+Quantidade de colunas: 9
+
+Colunas e tipos:
+ - product_id: object
+ - product_category_name: object
+ - product_name_lenght: float64
+ - product_description_lenght: float64
+ - product_photos_qty: float64
+ - product_weight_g: float64
+ - product_length_cm: float64
+ - product_height_cm: float64
+ - product_width_cm: float64
+
+Exemplo da primeira linha:
+ - product_id: 1e9e8ef04dbcff4541ed26657ea517e5
+ - product_category_name: perfumaria
+ - product_name_lenght: 40.0
+ - product_description_lenght: 287.0
+ - product_photos_qty: 1.0
+ - product_weight_g: 225.0
+ - product_length_cm: 16.0
+ - product_height_cm: 10.0
+ - product_width_cm: 14.0
+
+Estatísticas descritivas:
+                              product_id product_category_name  product_name_lenght  product_description_lenght  product_photos_qty  product_weight_g  product_length_cm  product_height_cm  product_width_cm
+count                              32951                 32341         32341.000000                32341.000000        32341.000000      32949.000000       32949.000000       32949.000000      32949.000000
+unique                             32951                    73                  NaN                         NaN                 NaN               NaN                NaN                NaN               NaN
+top     1e9e8ef04dbcff4541ed26657ea517e5       cama_mesa_banho                  NaN                         NaN                 NaN               NaN                NaN                NaN               NaN
+freq                                   1                  3029                  NaN                         NaN                 NaN               NaN                NaN                NaN               NaN
+mean                                 NaN                   NaN            48.476949                  771.495285            2.188986       2276.472488          30.815078          16.937661         23.196728
+std                                  NaN                   NaN            10.245741                  635.115225            1.736766       4282.038731          16.914458          13.637554         12.079047
+min                                  NaN                   NaN             5.000000                    4.000000            1.000000          0.000000           7.000000           2.000000          6.000000
+25%                                  NaN                   NaN            42.000000                  339.000000            1.000000        300.000000          18.000000           8.000000         15.000000
+50%                                  NaN                   NaN            51.000000                  595.000000            1.000000        700.000000          25.000000          13.000000         20.000000
+75%                                  NaN                   NaN            57.000000                  972.000000            3.000000       1900.000000          38.000000          21.000000         30.000000
+max                                  NaN                   NaN            76.000000                 3992.000000           20.000000      40425.000000         105.000000         105.000000        118.000000
+
+Medianas:
+ - product_name_lenght: 51.0
+ - product_description_lenght: 595.0
+ - product_photos_qty: 1.0
+ - product_weight_g: 700.0
+ - product_length_cm: 25.0
+ - product_height_cm: 13.0
+ - product_width_cm: 20.0

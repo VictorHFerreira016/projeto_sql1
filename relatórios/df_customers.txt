@@ -1,0 +1,33 @@
+Quantidade de linhas: 99441
+Quantidade de colunas: 5
+
+Colunas e tipos:
+ - customer_id: object
+ - customer_unique_id: object
+ - customer_zip_code_prefix: int64
+ - customer_city: object
+ - customer_state: object
+
+Exemplo da primeira linha:
+ - customer_id: 06b8999e2fba1a1fbc88172c00ba8bc7
+ - customer_unique_id: 861eff4711a542e4b93843c6dd7febb0
+ - customer_zip_code_prefix: 14409
+ - customer_city: franca
+ - customer_state: SP
+
+Estatísticas descritivas:
+                             customer_id                customer_unique_id  customer_zip_code_prefix customer_city customer_state
+count                              99441                             99441              99441.000000         99441          99441
+unique                             99441                             96096                       NaN          4119             27
+top     06b8999e2fba1a1fbc88172c00ba8bc7  8d50f5eadf50201ccdcedfb9e2ac8455                       NaN     sao paulo             SP
+freq                                   1                                17                       NaN         15540          41746
+mean                                 NaN                               NaN              35137.474583           NaN            NaN
+std                                  NaN                               NaN              29797.938996           NaN            NaN
+min                                  NaN                               NaN               1003.000000           NaN            NaN
+25%                                  NaN                               NaN              11347.000000           NaN            NaN
+50%                                  NaN                               NaN              24416.000000           NaN            NaN
+75%                                  NaN                               NaN              58900.000000           NaN            NaN
+max                                  NaN                               NaN              99990.000000           NaN            NaN
+
+Medianas:
+ - customer_zip_code_prefix: 24416.0

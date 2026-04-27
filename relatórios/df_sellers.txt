@@ -1,0 +1,31 @@
+Quantidade de linhas: 3095
+Quantidade de colunas: 4
+
+Colunas e tipos:
+ - seller_id: object
+ - seller_zip_code_prefix: int64
+ - seller_city: object
+ - seller_state: object
+
+Exemplo da primeira linha:
+ - seller_id: 3442f8959a84dea7ee197c632cb2df15
+ - seller_zip_code_prefix: 13023
+ - seller_city: campinas
+ - seller_state: SP
+
+Estatísticas descritivas:
+                               seller_id  seller_zip_code_prefix seller_city seller_state
+count                               3095             3095.000000        3095         3095
+unique                              3095                     NaN         611           23
+top     3442f8959a84dea7ee197c632cb2df15                     NaN   sao paulo           SP
+freq                                   1                     NaN         694         1849
+mean                                 NaN            32291.059451         NaN          NaN
+std                                  NaN            32713.453830         NaN          NaN
+min                                  NaN             1001.000000         NaN          NaN
+25%                                  NaN             7093.500000         NaN          NaN
+50%                                  NaN            14940.000000         NaN          NaN
+75%                                  NaN            64552.500000         NaN          NaN
+max                                  NaN            99730.000000         NaN          NaN
+
+Medianas:
+ - seller_zip_code_prefix: 14940.0
